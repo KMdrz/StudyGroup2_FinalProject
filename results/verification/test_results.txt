@@ -1,0 +1,52 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-9.0.2, pluggy-1.6.0 -- /opt/pyvenv/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.5', 'Platform': 'Linux-6.18.64-x86_64-with-glibc2.41', 'Packages': {'pytest': '9.0.2', 'pluggy': '1.6.0'}, 'Plugins': {'anyio': '4.13.0', 'ddtrace': '4.4.0', 'Faker': '40.1.2', 'asyncio': '1.3.0', 'cov': '7.0.0', 'json-report': '1.5.0', 'metadata': '3.1.1'}, 'PLATFORM': 'linux/amd64', 'CI': 'true'}
+rootdir: /mnt/data/DSA4153_FinalProject_Work/test-main
+plugins: anyio-4.13.0, ddtrace-4.4.0, Faker-40.1.2, asyncio-1.3.0, cov-7.0.0, json-report-1.5.0, metadata-3.1.1
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 41 items
+
+tests/test_acquisition.py::test_load_flemms_tables_success PASSED        [  2%]
+tests/test_acquisition.py::test_table2_has_expected_columns PASSED       [  4%]
+tests/test_acquisition.py::test_table4_has_expected_columns PASSED       [  7%]
+tests/test_acquisition.py::test_extracted_values_are_preserved PASSED    [  9%]
+tests/test_acquisition.py::test_national_flag_is_correct PASSED          [ 12%]
+tests/test_acquisition.py::test_missing_workbook_raises_error PASSED     [ 14%]
+tests/test_acquisition.py::test_missing_worksheet_raises_error PASSED    [ 17%]
+tests/test_acquisition.py::test_table2_insufficient_columns_raises_error PASSED [ 19%]
+tests/test_acquisition.py::test_table4_insufficient_columns_raises_error PASSED [ 21%]
+tests/test_acquisition.py::test_extract_rows_rejects_incomplete_layout PASSED [ 24%]
+tests/test_analysis.py::test_load_analysis_data_success PASSED           [ 26%]
+tests/test_analysis.py::test_load_analysis_data_missing_columns PASSED   [ 29%]
+tests/test_analysis.py::test_load_analysis_data_empty_file PASSED        [ 31%]
+tests/test_analysis.py::test_get_regional_data_excludes_national PASSED  [ 34%]
+tests/test_analysis.py::test_get_regional_data_rejects_no_regions PASSED [ 36%]
+tests/test_analysis.py::test_regional_rankings PASSED                    [ 39%]
+tests/test_analysis.py::test_gender_comparison PASSED                    [ 41%]
+tests/test_analysis.py::test_literacy_relationship PASSED                [ 43%]
+tests/test_analysis.py::test_national_literacy_distribution PASSED       [ 46%]
+tests/test_analysis.py::test_national_distribution_rejects_missing_national_record PASSED [ 48%]
+tests/test_analysis.py::test_national_distribution_rejects_duplicate_national_records PASSED [ 51%]
+tests/test_cleaning.py::test_normalize_region_name PASSED                [ 53%]
+tests/test_cleaning.py::test_make_region_key PASSED                      [ 56%]
+tests/test_cleaning.py::test_clean_table_converts_numeric_values PASSED  [ 58%]
+tests/test_cleaning.py::test_clean_table_identifies_national_record PASSED [ 60%]
+tests/test_cleaning.py::test_clean_table_rejects_duplicate_regions PASSED [ 63%]
+tests/test_cleaning.py::test_clean_table_rejects_invalid_numeric_values PASSED [ 65%]
+tests/test_cleaning.py::test_clean_table_does_not_modify_original PASSED [ 68%]
+tests/test_integration.py::test_integration_success PASSED               [ 70%]
+tests/test_integration.py::test_integration_preserves_measurement_values PASSED [ 73%]
+tests/test_integration.py::test_integration_rejects_unmatched_regions PASSED [ 75%]
+tests/test_integration.py::test_integration_rejects_duplicate_regions PASSED [ 78%]
+tests/test_integration.py::test_integration_does_not_modify_original_tables PASSED [ 80%]
+tests/test_validation.py::test_valid_data_passes PASSED                  [ 82%]
+tests/test_validation.py::test_rate_above_100_fails PASSED               [ 85%]
+tests/test_validation.py::test_missing_numeric_value_fails PASSED        [ 87%]
+tests/test_validation.py::test_duplicate_region_fails PASSED             [ 90%]
+tests/test_visualization.py::test_visualizations_generate_successfully PASSED [ 92%]
+tests/test_visualization.py::test_generated_visualizations_are_valid_png PASSED [ 95%]
+tests/test_visualization.py::test_visualization_rejects_missing_columns PASSED [ 97%]
+tests/test_visualization.py::test_visualization_rejects_missing_input_file PASSED [100%]
+
+============================== 41 passed in 4.43s ==============================
