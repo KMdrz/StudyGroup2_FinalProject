@@ -8,8 +8,8 @@ A reproducible Python project integrating regional literacy tables from the Phil
 
 - **Study Group name:** 2
 - **Members:** Calvario, Flores, Llera, Maderazo, Velarde
-- **Repository:** 
-- **Final commit:** 
+- **Repository:** https://github.com/KMdrz/StudyGroup2_FinalProject
+- **Final commit:** 266881f
 
 ## Problem and research questions
 
